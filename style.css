@@ -1,0 +1,340 @@
+
+/* Base */
+* { box-sizing: border-box; }
+:root {
+  /* --brown:#855338; */
+  --brown:#00674F;
+  --cream:#fffdf7;
+  --amber:#e4b04a;
+}
+/* Apply Bebas Neue to the whole site */
+/* Global font */
+body {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 700; /* Bold by default */
+}
+
+
+body.bg-cream{ background:var(--cream); color:#333; }
+.anva-navbar{ background:var(--brown); }
+.offcanvas{ background: var(--brown); color:#fff; }
+.offcanvas .nav-link, .offcanvas-title { color:#fff; }
+.mt-nav{ height:72px; }
+
+/* Hero */
+.hero{
+  margin-top: -15px;
+  min-height: 100vh;
+  background: url('untitled-design-1.jpg') center/cover no-repeat;
+  position: relative;
+}
+.hero-overlay{
+  min-height: 70vh;
+  /* backdrop-filter: brightness(0.85); */
+  color: #fff;
+}
+.btn-amber{ background:#d4a373; color:#fff; }
+.btn-amber:hover{ background:#c28c5e; }
+
+/* Product cards */
+.product-card .card-img-top{ height: 220px; object-fit: cover; }
+.bg-amber{ background: var(--amber); }
+.text-brown{ color: var(--brown); }
+
+/* Product page */
+.product-page img{ object-fit: cover; }
+
+/* Cart modal slideout feel */
+.modal-dialog-slideout.modal-dialog-end {
+  margin:0;
+  position: fixed;
+  right: 0;
+  height: 100%;
+  transform: translate3d(0,0,0);
+  width: 500px;
+}
+.modal-dialog-slideout .modal-content{
+  height:100%;
+  border-radius:0;
+}
+
+.offcanvas{
+  background-color:#00674F ;
+}
+
+@media (max-width: 768px) {
+.modal-dialog-slideout.modal-dialog-end {
+  margin:0;
+  position: fixed;
+  right: 0;
+  height: 100%;
+  transform: translate3d(0,0,0);
+  width: 350px;
+}
+
+.product-card .card-img-top{ height: 350px; object-fit: cover; }
+
+.hero{
+  margin-top: -20px;
+  min-height: 40vh;
+  background: url('untitled-design-2.jpg') center/cover no-repeat;
+  position: relative;
+}
+}
+
+/* footer */
+.footer {
+  background-color: #00674F; /* emerald green */
+  color: #ffffff;
+  padding: 50px 30px;
+  font-family: Arial, sans-serif;
+}
+
+/* ✅ Footer Grid */
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  max-width: 1600px;
+  margin: auto;
+  align-items: start;
+}
+
+.footer-col h3,
+.footer-col h4 {
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.footer-col p {
+  font-size: 1rem;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #d1fae5; /* lighter emerald */
+}
+
+/* ✅ Email Box */
+.email-box input {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  outline: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.social-links a {
+  display: inline-block;
+  margin-right: 15px;
+  font-size: 1.4rem;
+  color: white;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.social-links a:hover {
+  transform: scale(1.2);
+  color: #d1fae5;
+}
+
+/* ✅ Center Logo */
+.footer-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-logo img {
+  max-width: 250px;
+  border-radius: 25%;
+  background: #00674F;
+  padding: 1px;
+  transition: transform 0.3s ease;
+}
+
+.footer-logo img:hover {
+  transform: scale(1.1);
+}
+
+/* ✅ Bottom Footer */
+.footer-bottom {
+  text-align: center;
+  margin-top: 60px;
+  padding-top: 20px;
+  font-size: 0.95rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  height: 70px;
+}
+
+/* ✅ Responsive Breakpoints */
+
+/* 📱 Mobile */
+@media (max-width: 600px) {
+  .footer {
+    padding: 30px 15px;
+  }
+
+  .footer-col h3,
+  .footer-col h4 {
+    font-size: 1.1rem;
+  }
+
+  .footer-col p,
+  .footer-col ul li a {
+    font-size: 0.9rem;
+  }
+
+  .footer-logo img {
+    max-width: 80px;
+  }
+
+  .social-links a {
+    font-size: 1.2rem;
+  }
+}
+
+/* 💻 Tablet */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .footer {
+    padding: 40px 20px;
+  }
+
+  .footer-col h3,
+  .footer-col h4 {
+    font-size: 1.2rem;
+  }
+
+  .footer-logo img {
+    max-width: 110px;
+  }
+}
+
+/* 🖥️ Laptop/Desktop */
+@media (min-width: 1025px) and (max-width: 1800px) {
+  .footer {
+    padding: 60px 40px;
+  }
+
+  .footer-col h3,
+  .footer-col h4 {
+    font-size: 1.4rem;
+  }
+
+  .footer-logo img {
+    max-width: 160px;
+  }
+}
+
+/* 📺 Large TV Screens / 4K */
+@media (min-width: 1801px) {
+  .footer {
+    padding: 80px 80px;
+    font-size: 1.2rem;
+  }
+
+  .footer-container {
+    max-width: 2000px;
+    gap: 60px;
+  }
+
+  .footer-col h3,
+  .footer-col h4 {
+    font-size: 1.8rem;
+  }
+
+  .footer-col p,
+  .footer-col ul li a {
+    font-size: 1.3rem;
+  }
+
+  .footer-logo img {
+    max-width: 220px;
+  }
+
+  .social-links a {
+    font-size: 2rem;
+  }
+
+  .email-box input {
+    padding: 18px;
+    font-size: 1.2rem;
+  }
+}
+
+
+.anva-navbar {
+  background-color: #036b52;
+}
+
+.offcanvas .btn.btn-outline-light.btn-sm.rounded-circle {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.offcanvas .btn.btn-outline-light.btn-sm.rounded-circle:hover {
+  background-color: #fff;
+  color: #036b52;
+}
+
+.offcanvas .nav-link {
+  font-size: 1rem;
+  padding: 0.5rem 0;
+  transition: color 0.3s ease;
+}
+
+.offcanvas .nav-link:hover {
+  color: #e2e2e2;
+}
+
+
+#cart-count-badge {
+  font-size: 0.7rem;
+  padding: 0.35em 0.45em;
+  min-width: 1.3em;
+  text-align: center;
+}
+
+.shiny-gold {
+  font-size: x-large;
+  background: linear-gradient(
+    to right,
+    #AE8625 20%,
+    #F7Ef8A 40%,
+    #D2AC47 50%,
+    #EDC967 60%,
+    #DAA520 80% 
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shine 3s linear infinite;
+}
+
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
+}

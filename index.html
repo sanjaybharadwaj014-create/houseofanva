@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Anva Coffee — Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css" />
+ <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@700&display=swap" rel="stylesheet">
+
+</head>
+<body class="bg-cream">
+<nav class="navbar navbar-expand-sm navbar-dark fixed-top anva-navbar">
+  <div class="container-fluid position-relative d-flex align-items-center">
+
+    <!-- Cart button — LEFT -->
+  <button id="openCartBtn"
+        class="btn btn-outline-light btn-sm me-2 position-relative"
+        data-bs-toggle="modal" data-bs-target="#cartModal" aria-label="Open cart">
+  <i class="fa-solid fa-cart-shopping"></i>
+  <span id="cart-count-badge"
+        class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger d-none">
+    0
+  </span>
+</button>
+
+
+    <!-- Brand — CENTER -->
+    <a class="navbar-brand fw-semibold position-absolute start-50 translate-middle-x" href="index.html">
+      <!-- <img src="Gemini_Generated_Image_akygulakygulakyg.png" alt="logo" style="max-height:44px;"> -->
+    </a>
+
+    <!-- Toggler — RIGHT -->
+    <button class="navbar-toggler ms-auto" type="button"
+            data-bs-toggle="offcanvas" data-bs-target="#offcanvasNav" aria-controls="offcanvasNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Offcanvas Menu -->
+    <div class="offcanvas offcanvas-end " tabindex="-1" id="offcanvasNav">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title">Anva Coffee</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav ms-auto gap-2">
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="modal" href="#signInModal"><i class="fa-solid fa-right-to-bracket"></i>   Sign In</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="modal" href="#signUpModal"><i class="fa-solid fa-user-plus"></i>  Sign Up</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+
+<div class="mt-nav"></div>
+
+<section class="hero" id="home">
+  <div class="hero-overlay d-flex flex-column align-items-center justify-content-center text-center">
+ 
+  </div>
+</section>
+
+
+
+<section class="products container py-5" id="products">
+  <h2 class="text-center mb-4">Our Coffee</h2>
+  <div class="row g-4">
+    
+    <div class="col-12 col-sm-6 col-lg-3">
+      <div class="product-card card h-100 shadow-sm" data-product-id="legacy">
+        <img src="Gemini_Generated_Image_igl2pnigl2pnigl2.png" class="card-img-top" alt="Legacy">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Legacy</h5>
+          <div class="mb-2 small text-muted">From ₹168 · 200g</div>
+          <div class="mt-auto d-grid gap-2">
+            <button class="btn btn-success quick-buy-btn" data-id="legacy" data-name="Legacy" data-img="Gemini_Generated_Image_igl2pnigl2pnigl2.png">Quick Buy</button>
+            <a class="btn btn-outline-success" href="product-legacy.html">More Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+
+    <div class="col-12 col-sm-6 col-lg-3">
+      <div class="product-card card h-100 shadow-sm" data-product-id="harmony">
+        <img src="Gemini_Generated_Image_alv35ialv35ialv3.png" class="card-img-top" alt="Harmony">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Harmony</h5>
+          <div class="mb-2 small text-muted">From ₹159 · 200g</div>
+          <div class="mt-auto d-grid gap-2">
+            <button class="btn btn-success quick-buy-btn" data-id="harmony" data-name="Harmony" data-img="Gemini_Generated_Image_alv35ialv35ialv3.png">Quick Buy</button>
+            <a class="btn btn-outline-success" href="product-harmony.html">More Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+
+    <div class="col-12 col-sm-6 col-lg-3">
+      <div class="product-card card h-100 shadow-sm" data-product-id="bold">
+        <img src="Gemini_Generated_Image_3w4jq53w4jq53w4j.png" class="card-img-top" alt="Bold">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Bold</h5>
+          <div class="mb-2 small text-muted">From ₹142 · 200g</div>
+          <div class="mt-auto d-grid gap-2">
+            <button class="btn btn-success quick-buy-btn" data-id="bold" data-name="Bold" data-img="Gemini_Generated_Image_3w4jq53w4jq53w4j.png">Quick Buy</button>
+            <a class="btn btn-outline-success" href="product-bold.html">More Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+
+    <div class="col-12 col-sm-6 col-lg-3">
+      <div class="product-card card h-100 shadow-sm" data-product-id="gentlemen">
+        <img src="Gemini_Generated_Image_qu097oqu097oqu09.png" class="card-img-top" alt="Gentlemen Roast">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Gentlemen Roast</h5>
+          <div class="mb-2 small text-muted">From ₹166 · 200g</div>
+          <div class="mt-auto d-grid gap-2">
+            <button class="btn btn-success quick-buy-btn" data-id="gentlemen" data-name="Gentlemen Roast" data-img="Gemini_Generated_Image_qu097oqu097oqu09.png">Quick Buy</button>
+            <a class="btn btn-outline-success" href="product-gentlemen.html">More Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+     <div class="col-12 col-sm-6 col-lg-3">
+      <div class="product-card card h-100 shadow-sm" data-product-id="premium">
+        <img src="Gemini_Generated_Image_s1n3uis1n3uis1n3.png" class="card-img-top" alt="Premium Roast">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Premium</h5>
+          <div class="mb-2 small text-muted">From ₹254 · 200g</div>
+          <div class="mt-auto d-grid gap-2">
+            <button class="btn btn-success quick-buy-btn" data-id="premium" data-name="Gentlemen Roast" data-img="Gemini_Generated_Image_s1n3uis1n3uis1n3.png">Quick Buy</button>
+            <a class="btn btn-outline-success" href="Premium.html">More Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+       <div class="col-12 col-sm-6 col-lg-3">
+      <div class="product-card card h-100 shadow-sm" data-product-id="signature">
+        <img src="Gemini_Generated_Image_fpbi7cfpbi7cfpbi.png" class="card-img-top" alt="Gentlemen Roast">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Signature</h5>
+          <div class="mb-2 small text-muted">From ₹260 · 200g</div>
+          <div class="mt-auto d-grid gap-2">
+            <button class="btn btn-success quick-buy-btn" data-id="signature" data-name="Gentlemen Roast" data-img="Gemini_Generated_Image_fpbi7cfpbi7cfpbi.png">Quick Buy</button>
+            <a class="btn btn-outline-success" href="product-gentlemen.html">More Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+ <footer class="footer">
+    <div class="footer-container">
+
+      <!-- Subscribe Section -->
+      <div class="footer-col subscribe">
+        <h3>Never miss a thing</h3>
+        <p>Don’t miss out on offers, Events!</p>
+          <div class="social-links">
+          <a href="https://wa.me/message/UM3MRYGIZ2VJH1"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://www.instagram.com/houseofanva?igsh=aGQwdGNlenM4NHB4"><i class="fa-brands fa-instagram"></i></a>
+          <a href="mailto:Info@houseofanva.com?subject=Customer%20Enquiry&body=Hello%20Team,"><i class="fa-regular fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <!-- Center Image -->
+      <div class="footer-col footer-logo">
+        <img src="16644-removebg-preview.png" alt="Logo"/>
+      </div>
+
+      <!-- About Section -->
+      <div class="footer-col">
+        <h4>Address</h4>
+        <P>A Quality Products From  <br><strong class="shiny-gold">Naagalakshmi Ventures </strong><br>Padmanabhanagar , Bengaluru -560070</P>
+               
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Naagalakashmi Ventures. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+<!-- 🛒 CART MODAL -->
+<div class="modal fade right" id="cartModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-slideout modal-dialog-end">
+    <div class="modal-content d-flex flex-column h-100">
+      <div class="modal-header">
+        <h5 class="modal-title">Your Cart</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body flex-grow-1 overflow-auto">
+        <ul id="cart-items" class="list-group list-group-flush"></ul>
+      </div>
+      <div class="modal-footer d-flex flex-column">
+        <div class="w-100 d-flex justify-content-between align-items-center mb-2">
+          <div><small class="text-muted">Subtotal</small></div>
+          <div><strong>₹ <span id="cart-total">0</span></strong></div>
+        </div>
+        <div class="d-flex gap-2 w-100">
+          <button id="checkoutBtn" class="btn btn-success w-100">Proceed to Checkout</button>
+          <button class="btn btn-outline-success w-100" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ⚡ QUICK BUY MODAL -->
+<div class="modal fade" id="quickBuyModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-2 p-sm-3">
+      <div class="modal-header">
+        <h5 class="modal-title" id="qbTitle">Quick Buy</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="d-flex gap-3 align-items-center mb-3">
+          <img id="qbImg" src="" alt="Product image" class="rounded shadow-sm" width="84" height="84" style="object-fit:cover;">
+          <div>
+            <div id="qbName" class="fw-semibold"></div>
+            <div class="small text-muted">Unit: <span id="qbUnitPrice">₹0</span></div>
+          </div>
+        </div>
+        <div class="row g-3">
+          <!-- Roast dropdown (dynamic) -->
+          <div class="col-12 col-sm-6" id="qbRoastWrapper">
+            <label class="form-label">Roast</label>
+            <select id="qbRoast" class="form-select"></select>
+          </div>
+
+          <!-- Size dropdown -->
+          <div class="col-12 col-sm-6">
+            <label class="form-label">Size</label>
+            <select id="qbSize" class="form-select">
+              <option value="200">200 g</option>
+              <option value="600">600 g</option>
+              <option value="1000" selected>1 kg</option>
+            </select>
+          </div>
+
+          <!-- Quantity -->
+          <div class="col-12 col-sm-6">
+            <label class="form-label">Quantity</label>
+            <input id="qbQty" type="number" min="1" value="1" class="form-control">
+          </div>
+
+          <!-- Total -->
+          <div class="col-12 col-sm-6 d-flex align-items-end justify-content-sm-end">
+            <div class="fs-5">Total: <strong id="qbTotal">₹0</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer d-flex gap-2">
+        <button id="qbAddToCart" class="btn btn-success w-100">Add to Cart</button>
+        <button id="qbBuyNow" class="btn btn-outline-success w-100">Buy Now</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!--sign in-->
+<div class="modal fade" id="signInModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-3 p-sm-4">
+      <div class="modal-header border-0">
+        <h5 class="modal-title">Sign In</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="signinEmail" class="form-label">Email address</label>
+            <input type="email" id="signinEmail" class="form-control" placeholder="you@example.com" required>
+          </div>
+          <div class="mb-3">
+            <label for="signinPassword" class="form-label">Password</label>
+            <input type="password" id="signinPassword" class="form-control" placeholder="••••••••" required>
+          </div>
+          <div class="d-grid">
+            <button type="submit" class="btn btn-success">Sign In</button>
+          </div>
+        </form>
+        <div class="text-center mt-3 small">
+          Don't have an account? 
+          <a href="#" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#signUpModal">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!--sign up-->
+<div class="modal fade" id="signUpModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-3 p-sm-4">
+      <div class="modal-header border-0">
+        <h5 class="modal-title">Create Account</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="signupName" class="form-label">Full Name</label>
+            <input type="text" id="signupName" class="form-control" placeholder="John Doe" required>
+          </div>
+          <div class="mb-3">
+            <label for="signupEmail" class="form-label">Email address</label>
+            <input type="email" id="signupEmail" class="form-control" placeholder="you@example.com" required>
+          </div>
+          <div class="mb-3">
+            <label for="signupPassword" class="form-label">Password</label>
+            <input type="password" id="signupPassword" class="form-control" placeholder="••••••••" required>
+          </div>
+          <div class="d-grid">
+            <button type="submit" class="btn btn-success">Sign Up</button>
+          </div>
+        </form>
+        <div class="text-center mt-3 small">
+          Already have an account? 
+          <a href="#" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#signInModal">Sign In</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="cart.js"></script>
+</body>
+</html>

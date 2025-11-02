@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About — Anva Coffee</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-cream">
+<nav class="navbar navbar-expand-sm navbar-dark fixed-top anva-navbar">
+  <div class="container-fluid position-relative d-flex align-items-center">
+
+    <!-- Cart button — LEFT -->
+  <button id="openCartBtn"
+        class="btn btn-outline-light btn-sm me-2 position-relative"
+        data-bs-toggle="modal" data-bs-target="#cartModal" aria-label="Open cart">
+  <i class="fa-solid fa-cart-shopping"></i>
+  <span id="cart-count-badge"
+        class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger d-none">
+    0
+  </span>
+</button>
+
+
+    <!-- Brand — CENTER -->
+    <a class="navbar-brand fw-semibold position-absolute start-50 translate-middle-x" href="index.html">
+      <img src="16644-removebg-preview.png" alt="logo" style="max-height:44px;">
+    </a>
+
+    <!-- Toggler — RIGHT -->
+    <button class="navbar-toggler ms-auto" type="button"
+            data-bs-toggle="offcanvas" data-bs-target="#offcanvasNav" aria-controls="offcanvasNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Offcanvas Menu -->
+    <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasNav">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title">Anva Coffee</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav ms-auto gap-2">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="modal" href="#signInModal"><i class="fa-solid fa-right-to-bracket"></i>     Sign In</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="modal" href="#signUpModal"><i class="fa-solid fa-user-plus"></i>     Sign Up</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+<div class="mt-nav"></div>
+
+<section class="container py-5">
+  <div class="row align-items-center g-4">
+    <div class="col-lg-6">
+      <h1 class="mb-3">ANVA Coffee</h1>
+      <h4 class="text-brown">The Essence of Indian Excellence</h4>
+      <p>ANVA Coffee is defined by a singular commitment: the pursuit of the finest coffee beans cultivated on the Indian subcontinent. We do not just source coffee; we curate a premium experience rooted in exceptional heritage.</p>
+      <h4 class="text-brown">The Origin: Sacred Grounds</h4>
+      <p>Our beans originate exclusively from the revered hill stations of Coorg and Chikmagaluru. These elevated estates in Karnataka are not merely locations; they are the birthplace of Indian coffee and are recognized globally for their ideal microclimates. The unique soil composition, high altitude, and specific rainfall patterns of these regions impart a complexity and depth of flavor that cannot be replicated.</p>
+      <h4 class="text-brown">The Bean: Uncompromising Arabica</h4>
+      <p>We specialize in securing and presenting some of the finest Arabica beans available. Arabica is celebrated worldwide as the superior species, known for its refined profile. The ANVA selection offers a signature experience:</p>
+      <ul><strong>Aroma:</strong>Rich and intensely fragrant.</ul>
+      <ul><strong>Body:</strong>A smooth, velvety mouthfeel.</ul>
+      <ul><strong>Acidity:</strong>A bright, elegant complexity.</ul>
+      <p>Every bean is meticulously hand-picked and processed to preserve its inherent quality, ensuring that the distinguished character of our Arabica translates perfectly into your cup</p>
+      <h4 class="text-brown">The Experience: Taste the Difference</h4>
+      <p>ANVA Coffee is a dedication to quality over quantity. We invite you to experience the purity and prestige of a true single-origin Arabica—a luxury crafted from the mist-laden peaks of Coorg and Chikmagaluru.</p>
+    </div>
+    <div class="col-lg-6 text-center">
+      <img class="img-fluid rounded shadow-sm" src="undefined_A_cinematic,_dark-th.png" alt="Coffee estate">
+    </div>
+  </div>
+</section>
+ <footer class="footer">
+    <div class="footer-container">
+
+      <!-- Subscribe Section -->
+      <div class="footer-col subscribe">
+        <h3>Never miss a thing</h3>
+        <p>Don’t miss out on offers, Events!</p>
+          <div class="social-links">
+          <a href="https://wa.me/message/UM3MRYGIZ2VJH1"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://www.instagram.com/houseofanva?igsh=aGQwdGNlenM4NHB4"><i class="fa-brands fa-instagram"></i></a>
+          <a href="mailto:Info@houseofanva.com?subject=Customer%20Enquiry&body=Hello%20Team,"><i class="fa-regular fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <!-- Center Image -->
+      <div class="footer-col footer-logo">
+        <img src="16644-removebg-preview.png" alt="Logo"/>
+      </div>
+
+      <!-- About Section -->
+      <div class="footer-col">
+        <h4>Address</h4>
+        <P>A Quality Products From  <br><strong class="shiny-gold">Naagalakshmi Ventures </strong><br>Padmanabhanagar , Bengaluru -560070</P>
+               
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Naagalakashmi Ventures. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+<!-- 🛒 CART MODAL -->
+<div class="modal fade right" id="cartModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-slideout modal-dialog-end">
+    <div class="modal-content d-flex flex-column h-100">
+      <div class="modal-header">
+        <h5 class="modal-title">Your Cart</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body flex-grow-1 overflow-auto">
+        <ul id="cart-items" class="list-group list-group-flush"></ul>
+      </div>
+      <div class="modal-footer d-flex flex-column">
+        <div class="w-100 d-flex justify-content-between align-items-center mb-2">
+          <div><small class="text-muted">Subtotal</small></div>
+          <div><strong>₹ <span id="cart-total">0</span></strong></div>
+        </div>
+        <div class="d-flex gap-2 w-100">
+          <button id="checkoutBtn" class="btn btn-dark w-100">Proceed to Checkout</button>
+          <button class="btn btn-outline-secondary w-100" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<!--sign in-->
+<div class="modal fade" id="signInModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-3 p-sm-4">
+      <div class="modal-header border-0">
+        <h5 class="modal-title">Sign In</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="signinEmail" class="form-label">Email address</label>
+            <input type="email" id="signinEmail" class="form-control" placeholder="you@example.com" required>
+          </div>
+          <div class="mb-3">
+            <label for="signinPassword" class="form-label">Password</label>
+            <input type="password" id="signinPassword" class="form-control" placeholder="••••••••" required>
+          </div>
+          <div class="d-grid">
+            <button type="submit" class="btn btn-success">Sign In</button>
+          </div>
+        </form>
+        <div class="text-center mt-3 small">
+          Don't have an account? 
+          <a href="#" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#signUpModal">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!--sign up-->
+<div class="modal fade" id="signUpModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-3 p-sm-4">
+      <div class="modal-header border-0">
+        <h5 class="modal-title">Create Account</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="signupName" class="form-label">Full Name</label>
+            <input type="text" id="signupName" class="form-control" placeholder="John Doe" required>
+          </div>
+          <div class="mb-3">
+            <label for="signupEmail" class="form-label">Email address</label>
+            <input type="email" id="signupEmail" class="form-control" placeholder="you@example.com" required>
+          </div>
+          <div class="mb-3">
+            <label for="signupPassword" class="form-label">Password</label>
+            <input type="password" id="signupPassword" class="form-control" placeholder="••••••••" required>
+          </div>
+          <div class="d-grid">
+            <button type="submit" class="btn btn-success">Sign Up</button>
+          </div>
+        </form>
+        <div class="text-center mt-3 small">
+          Already have an account? 
+          <a href="#" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#signInModal">Sign In</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="cart.js"></script>
+</body>
+</html>
